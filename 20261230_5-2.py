@@ -1,5 +1,5 @@
 import random
-
+ 
 start = int(input("시작하려면 500원을 투입하세요: "))
 while start != 500:
     start = int(input("시작하려면 500원을 투입하세요: "))
