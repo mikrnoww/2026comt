@@ -25,5 +25,5 @@ elif age >= 10 and age <= 15:
     else:
         print("야간 대여 불가")
 
-else:
+else: 
     print("야간 대여 불가")
